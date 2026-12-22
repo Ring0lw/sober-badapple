@@ -16,7 +16,6 @@ its sized for 1440p so on 1080p its `./play.sh badapple.mp4 12 208 61`
 - sober has honeypot pages so dont go scaning its memory this only touches stuff the game uses itself
 - f9 keeps every frame so sober eats a few hundred mb extra till u leave
 - dont switch games mid song thats the Heartbeat its riding
-- `sobercave --f9` should open the console for u but nobody tested it
 
 detection: got thru most of the song once without a kick thats all i know so bans are ur problem
 
